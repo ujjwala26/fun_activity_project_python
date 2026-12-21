@@ -1,3 +1,4 @@
+```python
 
 import streamlit as st
 
@@ -72,10 +73,10 @@ else:
     st.balloons()
     st.title("I KNEW IT!! 😍❤️")
     st.subheader("You just made my day! 🥹")
-    st.write("Sending you unlimited hugs and kisses! 💋")
     st.write("You are special! 💕")
 
     if st.button("Start Again 🔄"):
         st.session_state.question = 0
         st.session_state.finished = False
         st.rerun()
+
